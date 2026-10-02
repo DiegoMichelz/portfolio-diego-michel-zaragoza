@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- SEO Técnico y Metadatos Obligatorios -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diego Michel Zaragoza | Junior Backend / Full Stack Developer &amp; Analista de Sistemas</title>
+  
+  <meta name="description" content="Portfolio profesional de Diego Michel Zaragoza, Desarrollador Backend y Analista de Sistemas, estudiante en UTN FRGP.">
+  <meta name="keywords" content="Diego Michel Zaragoza, Desarrollador Backend, Full Stack Developer, Analista de Sistemas, UTN FRGP, C#, .NET, C++, SQL Server, T-SQL, Programación III, Portfolio">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Diego Michel Zaragoza">
+  <meta name="theme-color" content="#061118">
+
+  <!-- Metadatos Open Graph para compartir en Redes Sociales -->
+  <meta property="og:title" content="Diego Michel Zaragoza | Junior Backend &amp; Analista de Sistemas">
+  <meta property="og:description" content="Portfolio profesional de Diego Michel Zaragoza, enfocado en backend, lógica algorítmica y bases de datos en UTN FRGP.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/foto-perfil.jpg">
+
+  <!-- Favicon SVG en tonos Azul Petróleo y Cian -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%23061118'/%3E%3Ctext x='50' y='65' fill='%2322d3ee' font-family='sans-serif' font-size='50' font-weight='bold' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+
+  <!-- Fuentes Tipográficas Google Fonts (Inter y Fira Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Hoja de Estilos Principal -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Accesibilidad: Enlace directo al contenido principal -->
+  <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- =========================================================================
+       1. MENÚ DE NAVEGACIÓN FIJO
+       ========================================================================= -->
+  <header class="header">
+    <div class="header-container">
+      <a href="#inicio" class="logo" aria-label="Ir al inicio - Diego Michel Zaragoza">
+        <span class="logo-code">&lt;</span>Diego Michel Zaragoza<span class="logo-code"> /&gt;</span>
+      </a>
+
+      <!-- Truco del Checkbox para Menú Móvil sin JavaScript -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir o cerrar menú de navegación">
+      <label for="menu-toggle" class="menu-btn" aria-label="Alternar navegación">
+        <span class="menu-icon-line"></span>
+        <span class="menu-icon-line"></span>
+        <span class="menu-icon-line"></span>
+      </label>
+      <!-- Backdrop transparente para cerrar el menú en móviles al hacer clic fuera -->
+      <label for="menu-toggle" class="menu-backdrop" aria-hidden="true"></label>
+
+      <nav class="nav-menu" aria-label="Navegación principal del sitio">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+          <li><a href="#conocimientos" class="nav-link">Conocimientos</a></li>
+          <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+          <li><a href="#redes" class="nav-link">Redes</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- =======================================================================
+         2. PRESENTACIÓN INICIAL CON FOTO (#inicio)
+         ======================================================================= -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Disponible para nuevos desafíos backend</span>
+          </div>
+
+          <!-- H1 Principal del sitio según directivas de SEO -->
+          <h1 class="hero-title">
+            <span class="hero-name">Diego Michel Zaragoza</span>
+            <span class="hero-subtitle">Junior Backend / Full Stack Developer &amp; Analista de Sistemas</span>
+          </h1>
+
+          <p class="hero-phrase">
+            Estudiante avanzado en la UTN FRGP, enfocado en backend, lógica algorítmica y bases de datos.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">
+              <span>Ver proyectos</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </a>
+            <a href="cv/cv-diego-zaragoza.pdf" download="cv-diego-zaragoza.pdf" class="btn btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true">
+                <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+              <span>Descargar CV</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="photo-backdrop-ring" aria-hidden="true"></div>
+          <div class="photo-frame">
+            <img src="img/foto-perfil.jpg" alt="Fotografía de perfil de Diego Michel Zaragoza" class="profile-img" width="320" height="320" fetchpriority="high">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. INFORMACIÓN GENERAL (SOBRE MÍ) (#sobre-mi)
+         ======================================================================= -->
+    <section id="sobre-mi" class="about-section">
+      <div class="container">
+        
+        <header class="section-header">
+          <span class="section-tag">// Trayectoria &amp; Formación</span>
+          <h2 class="section-title">Sobre mí</h2>
+          <p class="section-desc">Compromiso profesional, pensamiento lógico y formación académica rigurosa.</p>
+        </header>
+
+        <!-- Texto principal descriptivo -->
+        <article class="about-intro-card">
+          <p class="about-intro-text">
+            Estudiante avanzado de la Tecnicatura Universitaria en Programación (UTN FRGP) con sólida formación en desarrollo, lógica algorítmica, bases de datos y arquitectura de sistemas. Con amplia trayectoria en gestión operativa y resolución de problemas bajo presión.
+          </p>
+        </article>
+
+        <!-- Datos rápidos en tarjetas estilizadas -->
+        <h3 class="quick-facts-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="var(--color-acento)" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+          </svg>
+          Datos clave
+        </h3>
+        
+        <div class="quick-facts-grid">
+          <div class="fact-card">
+            <span class="fact-label">Ubicación</span>
+            <span class="fact-value">Tres Arroyos, Buenos Aires</span>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-label">Idiomas</span>
+            <span class="fact-value">Español (Nativo), Inglés (Intermedio / Técnico), Portugués (Básico)</span>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-label">Educación</span>
+            <span class="fact-value">Tecnicatura Universitaria en Programación - UTN FRGP (Alumno avanzado)</span>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-label">Materias actuales</span>
+            <span class="fact-value">Cursando Programación III, Metodología de Sistemas I y Análisis de Datos.</span>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-label">Experiencia actual</span>
+            <span class="fact-value">Desarrollo Backend y Proyectos Académicos</span>
+          </div>
+        </div>
+
+        <!-- Timeline breve de experiencia -->
+        <div class="timeline-container">
+          <h3 class="timeline-title">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="var(--color-acento)" aria-hidden="true">
+              <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/>
+            </svg>
+            Línea temporal de experiencia
+          </h3>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-badge">2024 – actualidad</span>
+              <h4 class="timeline-role">Desarrollo de Software y Formación Tecnológica</h4>
+              <p class="timeline-desc">Cursando materias troncales de la TUP en UTN FRGP y desarrollo de software con foco en backend, arquitectura y diseño estructurado.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-badge">2014 – actualidad</span>
+              <h4 class="timeline-role">Oficial Ayudante en la Policía de la Provincia de Buenos Aires</h4>
+              <p class="timeline-desc">Gestión operativa, liderazgo y análisis técnico con foco en resolución eficiente de situaciones críticas bajo alta demanda.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. CONOCIMIENTOS TÉCNICOS (#conocimientos)
+         ======================================================================= -->
+    <section id="conocimientos" class="skills-section">
+      <div class="container">
+        
+        <header class="section-header">
+          <span class="section-tag">// Stack Tecnológico</span>
+          <h2 class="section-title">Conocimientos</h2>
+          <p class="section-desc">Habilidades técnicas agrupadas por área de especialización, sin barras de porcentaje.</p>
+        </header>
+
+        <div class="skills-grid">
+          
+          <!-- Categoría 1: Lenguajes / Paradigmas -->
+          <article class="skill-category-card">
+            <div class="skill-category-header">
+              <svg class="skill-cat-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+              </svg>
+              <h3 class="skill-category-title">Lenguajes / Paradigmas</h3>
+            </div>
+            <div class="skills-chips-wrapper">
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">C#</span>
+              <span class="skill-chip">Programación Orientada a Objetos (POO)</span>
+            </div>
+          </article>
+
+          <!-- Categoría 2: Bases de Datos -->
+          <article class="skill-category-card">
+            <div class="skill-category-header">
+              <svg class="skill-cat-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 3.79 2 6v12c0 2.21 4.48 4 10 4s10-1.79 10-4V6c0-2.21-4.48-4-10-4zm0 2c4.42 0 8 1.34 8 2s-3.58 2-8 2-8-1.34-8-2 3.58-2 8-2zm8 14c0 .66-3.58 2-8 2s-8-1.34-8-2v-2.35c1.99 1.43 5.09 2.35 8 2.35s6.01-.92 8-2.35V18zm0-4.35c-1.99 1.43-5.09 2.35-8 2.35s-6.01-.92-8-2.35V9.65c1.99 1.43 5.09 2.35 8 2.35s6.01-.92 8-2.35v3.65z"/>
+              </svg>
+              <h3 class="skill-category-title">Bases de Datos</h3>
+            </div>
+            <div class="skills-chips-wrapper">
+              <span class="skill-chip">SQL Server</span>
+              <span class="skill-chip">T-SQL</span>
+              <span class="skill-chip">Stored Procedures</span>
+              <span class="skill-chip">Triggers</span>
+              <span class="skill-chip">MongoDB (NoSQL)</span>
+            </div>
+          </article>
+
+          <!-- Categoría 3: Sistemas y Arquitectura -->
+          <article class="skill-category-card">
+            <div class="skill-category-header">
+              <svg class="skill-cat-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16V4H4c-1.1 0-2 .9-2 2v11H0v3h14v-3H4V6zm19 2h-6c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1V9c0-.55-.45-1-1-1zm-1 9h-4v-7h4v7z"/>
+              </svg>
+              <h3 class="skill-category-title">Sistemas y Arquitectura</h3>
+            </div>
+            <div class="skills-chips-wrapper">
+              <span class="skill-chip">Manejo de memoria dinámica</span>
+              <span class="skill-chip">Estructuras de datos</span>
+              <span class="skill-chip">Sistemas operativos</span>
+              <span class="skill-chip">Redes</span>
+            </div>
+          </article>
+
+          <!-- Categoría 4: Herramientas -->
+          <article class="skill-category-card">
+            <div class="skill-category-header">
+              <svg class="skill-cat-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/>
+              </svg>
+              <h3 class="skill-category-title">Herramientas</h3>
+            </div>
+            <div class="skills-chips-wrapper">
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">GitHub</span>
+              <span class="skill-chip">Pericias informáticas</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. PROYECTOS (#proyectos)
+         ======================================================================= -->
+    <section id="proyectos" class="projects-section">
+      <div class="container">
+        
+        <header class="section-header">
+          <span class="section-tag">// Trabajos Prácticos &amp; Código</span>
+          <h2 class="section-title">Proyectos</h2>
+          <p class="section-desc">Desarrollo de software con foco en lógica, algoritmos y código ordenado.</p>
+        </header>
+
+        <div class="projects-grid">
+
+          <!-- Proyecto 1 (Destacado): Videojuego RPG en C++ -->
+          <article class="project-card project-card-featured">
+            <div class="featured-badge">Destacado</div>
+            <div class="project-media">
+              <img src="img/FondoMenu.png" alt="Pantalla de inicio del videojuego RPG La torre del Dragón Eterno" class="project-img" width="800" height="450" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span class="project-context">TP Final - Programación II</span>
+                <span class="project-role-badge">Rol: Desarrollador Backend / Lógica</span>
+              </div>
+              <h3 class="project-title">Videojuego "La torre del Dragón Eterno"</h3>
+              <p class="project-desc">
+                RPG por turnos en C++ desarrollado con la librería SFML. Manejo de estructuras de datos y lógica de estados.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/DiegoMichelz/game_la_torre_del_dragon_eterno_rpg" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">
+                  <span>Ver en GitHub</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z"/>
+                    <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: Portfolio Académico HTML/CSS -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="img/portfolio-preview.svg" alt="Mockup y vista previa del Portfolio Académico HTML y CSS" class="project-img" width="800" height="450" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span class="project-context">Desarrollo Web Personal</span>
+                <span class="project-role-badge">Rol: Frontend</span>
+              </div>
+              <h3 class="project-title">Portfolio Académico HTML/CSS</h3>
+              <p class="project-desc">
+                Portfolio web personal desarrollado con estándares modernos de HTML5 semántico, CSS3 puro con paleta Azul Petróleo, diseño mobile-first y optimización técnica para SEO.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/DiegoMichelz" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-btn">
+                  <span>Ver en GitHub</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z"/>
+                    <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. REDES SOCIALES (#redes)
+         ======================================================================= -->
+    <section id="redes" class="socials-section">
+      <div class="container">
+        
+        <header class="section-header">
+          <span class="section-tag">// Canales Directos</span>
+          <h2 class="section-title">Redes</h2>
+          <p class="section-desc">Conectemos para charlar sobre proyectos de software, desarrollo backend y tecnología.</p>
+        </header>
+
+        <div class="socials-grid">
+          
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/diego-m-zaragoza-177bb434b/" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Visitar perfil de LinkedIn de Diego Michel Zaragoza en nueva pestaña">
+            <div class="social-icon-wrapper">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9h2.79v8.37H6.46v-8.37M7.86 6.72a1.63 1.63 0 1 0 0 3.26 1.63 1.63 0 0 0 0-3.26z"/>
+              </svg>
+            </div>
+            <span class="social-name">LinkedIn</span>
+            <span class="social-action">Conectar perfil &rarr;</span>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/DiegoMichelz" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Visitar repositorios en GitHub de Diego Michel Zaragoza en nueva pestaña">
+            <div class="social-icon-wrapper">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+            </div>
+            <span class="social-name">GitHub</span>
+            <span class="social-action">Ver repositorios &rarr;</span>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:zaragozadiegom@gmail.com" class="social-card" aria-label="Enviar correo electrónico a Diego Michel Zaragoza">
+            <div class="social-icon-wrapper">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+            </div>
+            <span class="social-name">Email</span>
+            <span class="social-action">zaragozadiegom@gmail.com</span>
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/542983571934" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Abrir conversación de WhatsApp en nueva pestaña">
+            <div class="social-icon-wrapper">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.75-.67-1.25-1.49-1.4-1.74-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.71 4.3 3.8.6.26 1.07.42 1.44.54.61.19 1.16.17 1.6.1 1.25-.18 2.05-1.02 2.34-1.37.28-.35.28-.65.2-.81-.08-.17-.25-.26-.5-.38z"/>
+              </svg>
+            </div>
+            <span class="social-name">WhatsApp</span>
+            <span class="social-action">Enviar mensaje directo &rarr;</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. FORMULARIO DE CONTACTO (#contacto)
+         ======================================================================= -->
+    <section id="contacto" class="contact-section">
+      <div class="container">
+        
+        <header class="section-header">
+          <span class="section-tag">// Comunicación</span>
+          <h2 class="section-title">Contacto</h2>
+          <p class="section-desc">Escribime para coordinar entrevistas, consultas sobre proyectos o propuestas laborales.</p>
+        </header>
+
+        <div class="contact-card">
+          <!-- Formulario sin JS conectado a Formspree (reemplazar TU_ID con tu identificador) -->
+          <form action="https://formspree.io/f/TU_ID" method="POST" class="contact-form">
+            
+            <div class="form-group">
+              <label for="nombre" class="form-label">
+                <span>Nombre</span>
+                <span class="form-required" aria-hidden="true">* Requerido</span>
+              </label>
+              <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Ingresá tu nombre" required autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">
+                <span>Email</span>
+                <span class="form-required" aria-hidden="true">* Requerido</span>
+              </label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="tunombre@correo.com" required autocomplete="email">
+            </div>
+
+            <div class="form-group">
+              <label for="asunto" class="form-label">
+                <span>Asunto</span>
+                <span class="form-required" aria-hidden="true">* Requerido</span>
+              </label>
+              <input type="text" id="asunto" name="_subject" class="form-input" placeholder="Motivo de tu consulta o propuesta" required>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje" class="form-label">
+                <span>Mensaje</span>
+                <span class="form-required" aria-hidden="true">* Requerido</span>
+              </label>
+              <textarea id="mensaje" name="mensaje" rows="5" class="form-textarea" placeholder="Escribí aquí los detalles de tu consulta..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <span>Enviar</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/>
+              </svg>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p class="footer-copy">© 2026 Diego Michel Zaragoza - UTN FRGP</p>
+      <p class="footer-academic">
+        Tecnicatura Universitaria en Programación <span class="footer-accent">|</span> Programación III
+      </p>
+      <a href="#inicio" class="footer-back-to-top">
+        <span>Volver arriba</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
